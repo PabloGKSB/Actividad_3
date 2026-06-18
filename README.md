@@ -1,4 +1,3 @@
-````markdown
 # Actividad 3 - Mochila Extendida con Algoritmo Genético en CUDA
 
 ## Integrantes
@@ -509,6 +508,3 @@ El proyecto incluye:
 * Resultados experimentales en CSV.
 * Informe técnico en PDF.
 * Presentación utilizada en la defensa.
-
-```
-```
