@@ -1,0 +1,3 @@
+/home/grupo3/actividad_3_correccion_V2/build/CMakeFiles/test_01.dir
+/home/grupo3/actividad_3_correccion_V2/build/CMakeFiles/edit_cache.dir
+/home/grupo3/actividad_3_correccion_V2/build/CMakeFiles/rebuild_cache.dir
